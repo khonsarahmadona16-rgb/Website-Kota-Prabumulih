@@ -1,0 +1,35 @@
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Data Mahasiswa</title>
+</head>
+<body>
+
+  <h3>Data Mahasiswa</h3>
+
+  Nama  : <input type="text" id="nama"><br><br>
+  NIM   : <input type="text" id="NIM"><br><br>
+  Kelas :
+  <select id="kelas">
+  
+    <option value="S1 3A">S1 3A</option>
+    <option value="S1 3B">S1 3B</option>
+  </select><br><br>
+  Jurusan: <input type="text" id="jurusan"><br><br>
+
+  <button onclick="simpanData()">Simpan</button>
+
+  <script>
+    function simpanData() {
+      let konfirmasi = confirm("Apakah data akan disimpan?");
+      if (konfirmasi) {
+        alert("Data berhasil disimpan!");
+      } else {
+        alert("Penyimpanan dibatalkan.");
+      }
+    }
+  </script>
+
+</body>
+</html>

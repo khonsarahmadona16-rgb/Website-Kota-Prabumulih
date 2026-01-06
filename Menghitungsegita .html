@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Luas Segitiga</title>
+</head>
+<body>
+    <h2>Hitung Luas Segitiga</h2>
+    <form id="formSegitiga">
+        <label for="alas">Alas (dalam satuan panjang):</label>
+        <input type="number" id="alas" placeholder="Masukkan alas" required><br><br>
+        
+        <label for="tinggi">Tinggi (dalam satuan panjang):</label>
+        <input type="number" id="tinggi" placeholder="Masukkan tinggi" required><br><br>
+        
+        <button type="submit">Hitung Luas</button>
+    </form>
+    
+    <div id="hasil" style="margin-top: 20px; font-weight: bold;"></div>
+
+    <script>
+        // Tambahkan event listener untuk form
+        document.getElementById('formSegitiga').addEventListener('submit', function(event) {
+            event.preventDefault();  // Cegah form dari reload halaman
+            
+            // Ambil nilai dari input form
+            const alas = parseFloat(document.getElementById('alas').value);  // Variabel ALAS
+            const tinggi = parseFloat(document.getElementById('tinggi').value);  // Variabel TINGGI
+            
+            // Validasi input
+            if (!isNaN(alas) && !isNaN(tinggi) && alas > 0 && tinggi > 0) {
+                const luas = (alas * tinggi) / 2;  // Hitung luas segitiga
+                document.getElementById('hasil').innerText = 'Luas Segitiga: ' + luas;
+            } else {
+                document.getElementById('hasil').innerText = 'Masukkan nilai alas dan tinggi yang valid (harus angka positif)!';
+            }
+        });
+    </script>
+</body>
+</html>

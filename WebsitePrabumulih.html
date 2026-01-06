@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kota Prabumulih | Kota Nanas</title>
+
+<style>
+/* ===== ANIMASI UMUM ===== */
+.fade-up{
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp .9s ease forwards;
+}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* delay animasi */
+.delay-1{animation-delay:.2s}
+.delay-2{animation-delay:.4s}
+.delay-3{animation-delay:.6s}
+.delay-4{animation-delay:.8s}
+
+/* ===== HEADER EFFECT ===== */
+header{
+  position:relative;
+  overflow:hidden;
+}
+header::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at top,rgba(255,255,255,.25),transparent);
+}
+
+/* ===== CARD LEBIH CANTIK ===== */
+.card{
+  position:relative;
+}
+.card::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:20px;
+  background:linear-gradient(120deg,transparent,rgba(250,204,21,.15),transparent);
+  opacity:0;
+  transition:.4s;
+}
+.card:hover::after{
+  opacity:1;
+}
+
+/* ===== NAV SMOOTH ===== */
+html{
+  scroll-behavior:smooth;
+}
+
+/* ===== SLIDER ANIMASI HALUS ===== */
+.slides img{
+  filter:saturate(1.1);
+}
+
+:root{
+  --kuning:#facc15;
+  --hijau:#16a34a;
+  --hijau-gelap:#14532d;
+  --bg:#f0fdf4;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:var(--bg);
+  color:#14532d;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,var(--kuning),var(--hijau));
+  color:#fff;
+  padding:70px 20px;
+  text-align:center;
+}
+header h1{font-size:42px;margin:0}
+header p{font-size:18px;max-width:700px;margin:auto}
+
+/* NAV */
+nav{
+  background:#14532d;
+  padding:12px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  position:sticky;
+  top:0;
+  z-index:99;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{color:var(--kuning)}
+
+/* SLIDER */
+.slider{
+  width:100%;
+  overflow:hidden;
+}
+.slides{
+  display:flex;
+  width:400%;
+  animation:slide 16s infinite;
+}
+.slides img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+}
+@keyframes slide{
+  0%{transform:translateX(0)}
+  25%{transform:translateX(0)}
+  30%{transform:translateX(-100%)}
+  55%{transform:translateX(-100%)}
+  60%{transform:translateX(-200%)}
+  85%{transform:translateX(-200%)}
+  100%{transform:translateX(-300%)}
+}
+
+/* SECTION */
+section{
+  padding:60px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+section h2{
+  text-align:center;
+  color:var(--hijau-gelap);
+  margin-bottom:35px;
+  font-size:32px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.card:hover{transform:translateY(-6px)}
+.card img{
+  width:100%;
+  height:450px;
+  object-fit:cover;
+}
+.card div{
+  padding:15px;
+}
+.card h3{margin-top:0;color:var(--hijau)}
+
+/* GALERI */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+.gallery img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:15px;
+  transition:.3s;
+}
+.gallery img:hover{
+  transform:scale(1.05);
+  box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+/* MAP */
+iframe{
+  width:100%;
+  height:350px;
+  border-radius:20px;
+  border:none;
+}
+
+/* FOOTER */
+footer{
+  background:#14532d;
+  color:white;
+  text-align:center;
+  padding:10;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍍 Kota Prabumulih 🌿</h1>
+  <p>Kota Nanas di Provinsi Sumatera Selatan yang kaya sejarah, potensi alam, dan budaya</p>
+</header>
+
+<nav>
+  <a href="#sejarah">📜 Sejarah</a>
+  <a href="#ikon">🍍 Ikon</a>
+  <a href="#galeri">🖼️ Galeri</a>
+  <a href="#makanan">🍽️ Makanan</a>
+  <a href="#maps">🗺️ Maps</a>
+</nav>
+
+
+    <img src="prabudulu3.jpeg" style="width: 1230px;">
+
+<!-- SEJARAH -->
+<section id="sejarah">
+<h2>📜 Sejarah Kota Prabumulih</h2>
+<p>
+🍍Sejarah Kota Prabumulih
+Kota Prabumulih berawal dari wilayah permukiman yang berkembang di sekitar jalur perdagangan dan perkebunan di Sumatera Selatan. Pada masa Kesultanan Palembang, daerah ini berfungsi sebagai wilayah penyangga dan persinggahan penting. Perkembangannya semakin pesat sejak ditemukannya sumber daya minyak dan gas bumi, yang mendorong pertumbuhan ekonomi dan penduduk. Hingga akhirnya, Prabumulih resmi menjadi kota otonom pada tahun 2001 dan dikenal sebagai Kota Nanas yang terus berkembang di bidang industri, perdagangan, dan jasa.
+Kota Prabumulih juga memiliki sejarah yang erat kaitannya dengan perkembangan wilayah perkebunan dan perkeretaapian di Sumatera Selatan sejak masa kolonial Belanda, di mana daerah ini awalnya dikenal sebagai kawasan persinggahan dan pusat pengumpulan hasil bumi. Seiring waktu, Prabumulih berkembang pesat menjadi kota mandiri yang diresmikan pada tahun 2001, dengan perekonomian yang bertumpu pada sektor energi, perdagangan, dan pertanian. Salah satu ciri khas yang menonjol adalah nanas, yang tumbuh subur di wilayah ini dan menjadi simbol identitas daerah, sehingga Prabumulih dikenal luas sebagai "🍍Kota Nanas🍍", diwujudkan melalui berbagai ikon kota seperti Tugu Nanas dan Jembatan Nanas yang melambangkan kesuburan alam, kerja keras masyarakat, serta kebanggaan daerah terhadap potensi lokalnya.
+
+</p>
+<p>
+Pada masa kolonial Belanda, Prabumulih menjadi pusat transportasi dan perdagangan karena letaknya yang strategis.
+Melalui UU No. 6 Tahun 2001, Prabumulih resmi menjadi kota otonom pada tanggal 21 Juni 2001.
+</p>
+</section>
+<!-- PEMERINTAHAN -->
+<section id="pemerintahan">
+  <h2>🏛️ Pemerintahan Kota Prabumulih</h2>
+
+
+  <div class="grid">
+    <!-- WALI KOTA -->
+    <div class="card fade-up delay-1">
+      <img src="walikota.jpeg" alt="walikota" class="foto-prjabat">
+      <div style="text-align:center">
+        <h3>Wali Kota Prabumulih</h3>
+        <p><strong>H.ARLAN</strong></p>
+        <p>Memimpin penyelenggaraan pemerintahan dan pembangunan Kota Prabumulih.</p>
+      </div>
+    </div>
+
+    <!-- WAKIL WALI KOTA -->
+    <div class="card fade-up delay-2">
+      <img src="wakil walikota.jpeg" alt="Wakil walikota">
+      <div style="text-align:center">
+        <h3>Wakil Wali Kota Prabumulih</h3>
+        <p><strong>FRANKY NASRIL,S.Kom.,M.M</strong></p>
+        <p>Mendampingi Wali Kota dalam menjalankan roda pemerintahan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IKON -->
+<section id="ikon">
+  <h2>🍍 Ikon Kota Prabumulih</h2>
+
+  <div class="grid">
+    <!-- IKON 1 -->
+    <div class="card">
+      <img src="tugu nanas.png" alt="Tugu Nanas Prabumulih">
+      <div>
+        <h3>Tugu Nanas</h3>
+        <p>
+          Tugu Nanas merupakan ikon utama Kota Prabumulih yang melambangkan
+          potensi pertanian nanas dan identitas kota sebagai Kota Nanas.
+        </p>
+      </div>
+    </div>
+
+    <!-- IKON 2 -->
+    <div class="card">
+      <img src="ptg kuda.jpeg" alt="Patung Kuda Prabumulih">
+      <div>
+        <h3>Patung Kuda</h3>
+        <p>
+          Patung Kuda melambangkan kekuatan, keberanian, dan semangat kerja keras
+          masyarakat Prabumulih dalam membangun kota.
+        </p>
+      </div>
+    </div>
+
+    <!-- IKON 3 -->
+    <div class="card">
+      <img src="pj.jpeg" alt="Taman Kota Prabujaya">
+      <div>
+        <h3>Taman Kota Prabujaya</h3>
+        <p>
+          Taman Kota Prabujaya adalah ruang terbuka hijau publik yang berfungsi
+          sebagai tempat rekreasi, interaksi sosial, dan penyeimbang lingkungan.
+        </p>
+      </div>
+    </div>
+
+    <!-- IKON 4 -->
+    <div class="card">
+      <img src="jembatan nanas.png" alt="Jembatan Nanas Prabumulih">
+      <div>
+        <h3>Jembatan Nanas</h3>
+        <p>
+          Jembatan Nanas menjadi salah satu penanda modern kota yang
+          mencerminkan kemajuan infrastruktur dan ciri khas Prabumulih.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- GALERI -->
+<section id="galeri">
+<h2>🖼️ Galeri Foto Prabumulih</h2>
+<div class="gallery">
+  <img src="tugu kecik prabumulih.jpg">
+  <img src="nanas prabumulih.jpg">
+  <img src="stasiun prabumulih.png">
+  <img src="pemkot prabumuih.png">
+  <img src="plyover prabumulih.png">
+  <img src="air mancur.jpeg">
+  <img src="karnaval.jpeg">
+  <img src="lapangan.jpeg">
+  <img src="tugu jogja.jpeg">
+  <img src="tol prabu.jpeg">
+</div>
+</section>
+
+<!-- MAKANAN KHAS -->
+<section id="makanan">
+  <h2>🍽️ Makanan Khas Prabumulih</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="bolu nns.webp">
+      <div>
+        <h3>🍍 Bolu Nanas</h3>
+        <p>Bolu nanas adalah kue bolu yang dibuat dengan campuran buah nanas, baik berupa jus nanas, potongan nanas, maupun selai nanas. Kue ini memiliki tekstur lembut, rasa manis dengan sentuhan asam segar, serta aroma khas nanas yang wangi. Bolu nanas dapat diolah dengan cara dipanggang atau dikukus, dan sering dijadikan kudapan, hidangan acara keluarga, maupun oleh-oleh khas daerah, termasuk di daerah penghasil nanas seperti Prabumulih..</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="laksan.jpeg">
+      <div>
+        <h3>🥞 Laksan</h3>
+        <p>Laksan adalah makanan khas Sumatera Selatan yang terbuat dari adonan ikan dan sagu (mirip pempek), kemudian dipotong-potong dan disajikan dengan kuah santan kental berwarna kuning yang gurih dan beraroma rempah. Laksan memiliki cita rasa lezat, gurih, dan sedikit pedas, serta biasanya disantap sebagai menu sarapan atau hidangan tradisional pada acara tertentu.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="temppoyak.webp">
+      <div>
+        <h3>🥘 Tempoyak</h3>
+        <p>Tempoyak adalah makanan khas Sumatera, termasuk Sumatera Selatan, yang dibuat dari daging buah durian yang difermentasi. Proses fermentasi ini menghasilkan cita rasa asam yang khas, aroma kuat, dan tekstur lembut. Tempoyak biasanya digunakan sebagai bumbu masakan, seperti ikan patin tempoyak, atau dijadikan sambal tempoyak yang pedas dan menggugah selera.</p>
+      </div>
+    </div>
+  </div>
+<!-- MAPS -->
+<section id="maps">
+<h2>🗺️ Lokasi Kota Prabumulih</h2>
+<iframe src="https://www.google.com/maps?q=Prabumulih&output=embed"></iframe>
+</section>
+<footer>
+🍍 © 2026 Kota Prabumulih – Kota Nanas 🌿  
+</footer>
+
+</section>
+</body>
+</html>

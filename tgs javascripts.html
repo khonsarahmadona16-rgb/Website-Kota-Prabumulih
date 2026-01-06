@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh HTML dengan JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: yellow;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: dodgerblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Halo Interaksi HTML & JavaScript</h1>
+    <p>Klik tombol di bawah untuk melihat pesan:</p>
+
+    <button onclick="tampilkanPesan()">Klik Saya!</button>
+
+    <script>
+        function tampilkanPesan() {
+            alert("Halo! Ini pesan dari JavaScript   ");
+        }
+    </script>
+</body>
+</html>
